@@ -158,6 +158,7 @@
     '</div>' +
     '<div class="hs-footer-legal">' +
       'Healthy Smile By N &mdash; studio dentistico, sede operativa: Via Madama Cristina 2, 10125 Torino &middot; Tel. <a href="tel:+390112488248">011 2488248</a><br>' +
+      'Direttore sanitario: Dott. Nicola Palmia, odontoiatra &middot; Albo di Pordenone n. 526<br>' +
       'Societ&agrave; titolare: Dominus Srl &middot; sede legale: Via Lagrange 10, Torino &middot; P.IVA 12923420017<br>' +
       'Le informazioni di questa pagina hanno finalit&agrave; informativa e non sostituiscono la valutazione clinica.' +
     '</div>';
