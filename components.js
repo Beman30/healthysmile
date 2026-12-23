@@ -356,8 +356,20 @@
       .addEventListener('click', function(){ scegli('rejected', false); });
   }
 
+  function mostraDirezioneSanitaria(){
+    if(document.getElementById('hs-direzione-sanitaria')) return;
+    var notice = document.createElement('div');
+    notice.id = 'hs-direzione-sanitaria';
+    notice.style.cssText = 'background:#171719;color:#fafaf8;border-bottom:1px solid #494349;padding:10px 24px;text-align:center;font-family:system-ui,sans-serif;font-size:15px;line-height:1.5;font-weight:500;position:relative;z-index:2';
+    notice.textContent = 'Direttore sanitario: Dott. Nicola Palmia, odontoiatra · Albo di Pordenone n. 526';
+    var nav = document.getElementById('hs-nav');
+    if(nav && nav.parentNode === document.body) nav.insertAdjacentElement('afterend', notice);
+    else document.body.insertBefore(notice, document.body.firstChild);
+  }
+
   function init(){
     inject();
+    mostraDirezioneSanitaria();
     injectCookieBanner();
   }
 
